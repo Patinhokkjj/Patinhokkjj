@@ -41,9 +41,9 @@
   <img height="170" src="https://streak-stats.demolab.com/?user=Patinhokkjj&hide_border=true&background=0B1F1C&ring=3DF5C0&fire=3DF5C0&currStreakNum=2FD9A0&currStreakLabel=3DF5C0&sideNums=2FD9A0&sideLabels=1FB8A0&dates=1FB8A0&v=4" alt="Streak" />
 </p>
 
-<p align="center">
+<!--<p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Patinhokkjj&hide_border=true&bg_color=0B1F1C&color=2FD9A0&line=3DF5C0&point=FFFFFF&area=true&area_color=1FB8A0&title_color=3DF5C0&v=4" alt="Gráfico de atividade" width="95%" />
-</p>
+</p>--!>
 
 ---
 
